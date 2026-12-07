@@ -5,12 +5,9 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assert
 import androidx.compose.ui.test.assertIsNotFocused
 import androidx.compose.ui.test.click
-import androidx.compose.ui.test.hasAnyAncestor
-import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
-import androidx.compose.ui.test.isPopup
-import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
@@ -19,6 +16,7 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.requestFocus
 import androidx.compose.ui.test.v2.runComposeUiTest
 import dev.yuyuyuyuyu.genkaikor.ui.GenkaikorApp
+import dev.yuyuyuyuyu.mycomposables.SimpleTopAppBarTestTags
 import genkaikor.shared.generated.resources.Res
 import genkaikor.shared.generated.resources.app_name
 import genkaikor.shared.generated.resources.open_source_licenses
@@ -42,7 +40,7 @@ class GenkaikorAppTest {
 
             // Assert
             onNodeWithText(getString(Res.string.open_source_licenses)).assertExists()
-            onNodeWithContentDescription("navigate back").assertExists()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).assertExists()
         }
 
     @Test
@@ -56,11 +54,11 @@ class GenkaikorAppTest {
             chooseOpenSourceLicensesFromMenu()
 
             // Act
-            onNodeWithContentDescription("navigate back").performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).performClick()
 
             // Assert
             onNodeWithText(getString(Res.string.app_name)).assertExists()
-            onNodeWithContentDescription("navigate back").assertDoesNotExist()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).assertDoesNotExist()
             onNode(hasSetTextAction()).assert(hasText("ことりんっっっ！"))
         }
 
@@ -75,11 +73,11 @@ class GenkaikorAppTest {
             chooseOpenSourceLicensesFromMenu()
 
             // Act
-            onNodeWithContentDescription("navigate back").performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).performClick()
 
             // Assert
             onNodeWithText(getString(Res.string.app_name)).assertExists()
-            onNodeWithContentDescription("navigate back").assertDoesNotExist()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).assertDoesNotExist()
         }
 
     @Test
@@ -114,13 +112,17 @@ class GenkaikorAppTest {
             onNode(hasSetTextAction()).assertIsNotFocused()
         }
 
-    private fun ComposeUiTest.chooseOpenSourceLicensesFromMenu() = chooseFromMenu(0)
+    private fun ComposeUiTest.chooseOpenSourceLicensesFromMenu() {
+        chooseFromMenu(menuItemTag = SimpleTopAppBarTestTags.OPEN_SOURCE_LICENSES_BUTTON)
+    }
 
-    private fun ComposeUiTest.chooseSourceCodeFromMenu() = chooseFromMenu(1)
+    private fun ComposeUiTest.chooseSourceCodeFromMenu() {
+        chooseFromMenu(menuItemTag = SimpleTopAppBarTestTags.SOURCE_CODE_BUTTON)
+    }
 
-    private fun ComposeUiTest.chooseFromMenu(index: Int) {
-        onNodeWithContentDescription("menu").performClick()
-        onAllNodes(hasClickAction() and hasAnyAncestor(isPopup()))[index].performClick()
+    private fun ComposeUiTest.chooseFromMenu(menuItemTag: String) {
+        onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
+        onNodeWithTag(menuItemTag).performClick()
     }
 }
 

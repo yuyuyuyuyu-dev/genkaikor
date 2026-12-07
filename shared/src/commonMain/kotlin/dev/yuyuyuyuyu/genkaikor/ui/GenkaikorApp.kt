@@ -21,8 +21,8 @@ import dev.yuyuyuyuyu.genkaikor.di.uiModule
 import dev.yuyuyuyuyu.genkaikor.ui.genkaikor.Genkaikor
 import dev.yuyuyuyuyu.genkaikor.ui.genkaikor.GenkaikorViewModel
 import dev.yuyuyuyuyu.genkaikor.ui.openSourceLicenseList.OpenSourceLicenseList
-import dev.yuyuyuyuyu.mymaterialtheme.MyMaterialTheme
-import dev.yuyuyuyuyu.simpleTopAppBar.SimpleTopAppBar
+import dev.yuyuyuyuyu.mycomposables.LittleDivaTheme
+import dev.yuyuyuyuyu.mycomposables.SimpleTopAppBar
 import genkaikor.shared.generated.resources.Res
 import genkaikor.shared.generated.resources.app_name
 import genkaikor.shared.generated.resources.open_source_licenses
@@ -44,7 +44,7 @@ fun GenkaikorApp(libraries: Libs?) {
                 modules(uiModule, domainModule)
             },
     ) {
-        MyMaterialTheme {
+        LittleDivaTheme {
             Scaffold(
                 modifier =
                     Modifier.pointerInput(focusManager) {

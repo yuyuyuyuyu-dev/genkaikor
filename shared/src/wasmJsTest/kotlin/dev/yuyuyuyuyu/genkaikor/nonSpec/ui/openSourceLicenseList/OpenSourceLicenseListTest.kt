@@ -2,15 +2,13 @@ package dev.yuyuyuyuyu.genkaikor.nonSpec.ui.openSourceLicenseList
 
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertCountEquals
-import androidx.compose.ui.test.hasAnyAncestor
-import androidx.compose.ui.test.hasClickAction
-import androidx.compose.ui.test.isPopup
 import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.v2.runComposeUiTest
 import com.mikepenz.aboutlibraries.Libs
 import dev.yuyuyuyuyu.genkaikor.ui.GenkaikorApp
+import dev.yuyuyuyuyu.mycomposables.SimpleTopAppBarTestTags
 import kotlin.test.Test
 
 @OptIn(ExperimentalTestApi::class)
@@ -38,8 +36,8 @@ class OpenSourceLicenseListTest {
             }
 
             // Act
-            onNodeWithContentDescription("menu").performClick()
-            onAllNodes(hasClickAction() and hasAnyAncestor(isPopup()))[0].performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.OPEN_SOURCE_LICENSES_BUTTON).performClick()
 
             // Assert
             onAllNodesWithText("Example Library").assertCountEquals(1)

@@ -37,8 +37,7 @@ kotlin {
             implementation(libs.compose.materialIconsExtended)
             implementation(libs.aboutlibraries.compose.m3)
 
-            implementation(libs.myMaterialTheme)
-            implementation(libs.simpleTopAppBar)
+            implementation(libs.myComposables)
         }
         wasmJsTest.dependencies {
             implementation(libs.kotlin.test)
