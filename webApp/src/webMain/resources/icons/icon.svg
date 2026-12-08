@@ -8,17 +8,17 @@
 	<g fill="none" stroke-linecap="round" stroke-linejoin="round">
 		<path
 			d="M126 196 H306 C295 236 270 264 236 284"
-			stroke="#F2F8FF"
+			stroke="#FFFFFF"
 			stroke-width="46"
 		/>
 		<path
 			d="M214 236 C216 300 199 345 150 378"
-			stroke="#F2F8FF"
+			stroke="#FFFFFF"
 			stroke-width="46"
 		/>
 		<path
 			d="M344 150 L360 196 M386 140 L402 186"
-			stroke="#FFB0CF"
+			stroke="#A0CAFF"
 			stroke-width="28"
 		/>
 	</g>
