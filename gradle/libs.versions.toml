@@ -6,7 +6,7 @@ composePwa = "0.7.0"
 detekt = "1.23.8"
 koin = "4.2.2"
 kotlin = "2.5.0"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 ktlintCli = "1.8.0"
 # material-icons-extended is no longer published alongside Compose Multiplatform releases
 materialIconsExtended = "1.7.3"
