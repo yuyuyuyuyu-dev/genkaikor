@@ -27,7 +27,7 @@ kotlin {
             implementation(libs.compose.components.resources)
             implementation(libs.aboutlibraries.compose.core)
         }
-        wasmJsTest.dependencies {
+        webTest.dependencies {
             implementation(libs.kotlin.test)
             implementation(libs.compose.uiTest)
         }
@@ -39,7 +39,6 @@ detekt {
     // and pointing at `src` keeps the generated sources under `build` out of the analysis.
     source.setFrom("src")
     buildUponDefaultConfig = true
-    config.setFrom(rootProject.file("detekt.yml"))
 }
 
 ktlint {
