@@ -11,7 +11,7 @@ ktlintCli = "1.8.0"
 # material-icons-extended is no longer published alongside Compose Multiplatform releases
 materialIconsExtended = "1.7.3"
 myComposables = "0.2.0"
-versionCatalogUpdate = "1.1.2"
+versionCatalogUpdate = "1.1.3"
 
 [libraries]
 aboutlibraries-compose-core = { module = "com.mikepenz:aboutlibraries-compose-core", version.ref = "aboutLibraries" }
