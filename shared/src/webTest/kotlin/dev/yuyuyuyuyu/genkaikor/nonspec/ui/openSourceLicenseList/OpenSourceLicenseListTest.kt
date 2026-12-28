@@ -1,4 +1,4 @@
-package dev.yuyuyuyuyu.genkaikor.nonSpec.ui.openSourceLicenseList
+package dev.yuyuyuyuyu.genkaikor.nonspec.ui.openSourceLicenseList
 
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertCountEquals

@@ -1,4 +1,4 @@
-package dev.yuyuyuyuyu.genkaikor.nonSpec.domain.useCase
+package dev.yuyuyuyuyu.genkaikor.nonspec.domain.useCase
 
 import dev.yuyuyuyuyu.genkaikor.domain.useCase.InsertDakutenUseCase
 import kotlin.test.Test

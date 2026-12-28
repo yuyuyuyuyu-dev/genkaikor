@@ -1,4 +1,4 @@
-package dev.yuyuyuyuyu.genkaikor.nonSpec.ui.genkaikor
+package dev.yuyuyuyuyu.genkaikor.nonspec.ui.genkaikor
 
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsNotEnabled
