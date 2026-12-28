@@ -49,6 +49,11 @@ detekt {
     // and pointing at `src` keeps the generated sources under `build` out of the analysis.
     source.setFrom("src")
     buildUponDefaultConfig = true
+    config.setFrom(
+        resources.text
+            .fromUri("https://raw.githubusercontent.com/yuyuyuyuyu-dev/repo-config/main/detekt.yml")
+            .asFile(),
+    )
 }
 
 ktlint {

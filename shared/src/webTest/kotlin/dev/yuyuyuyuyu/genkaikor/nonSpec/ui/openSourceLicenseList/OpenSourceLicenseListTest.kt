@@ -30,7 +30,8 @@ class OpenSourceLicenseListTest {
                           "licenses": {}
                         }
                         """.trimIndent(),
-                    ).build()
+                    )
+                    .build()
             setContent {
                 GenkaikorApp(libraries)
             }

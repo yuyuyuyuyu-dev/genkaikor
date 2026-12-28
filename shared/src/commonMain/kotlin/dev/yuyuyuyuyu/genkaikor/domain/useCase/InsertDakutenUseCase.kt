@@ -9,5 +9,6 @@ class InsertDakutenUseCase {
         text
             .map {
                 if (IGNORE_LIST.contains(it)) it else "$it゛"
-            }.joinToString("")
+            }
+            .joinToString("")
 }
