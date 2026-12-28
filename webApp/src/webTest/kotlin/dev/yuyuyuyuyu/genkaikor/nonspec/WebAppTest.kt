@@ -1,4 +1,4 @@
-package dev.yuyuyuyuyu.genkaikor.nonSpec
+package dev.yuyuyuyuyu.genkaikor.nonspec
 
 import androidx.compose.ui.test.ComposeUiTest
 import androidx.compose.ui.test.ExperimentalTestApi
