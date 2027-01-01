@@ -2,7 +2,7 @@
 aboutLibraries = "15.3.0"
 androidx-lifecycle = "2.11.0"
 composeMultiplatform = "1.13.0"
-composePwa = "0.7.0"
+composePwa = "0.8.0-alpha01"
 detekt = "2.0.0-alpha.8"
 koin = "4.2.2"
 kotlin = "2.5.0"
